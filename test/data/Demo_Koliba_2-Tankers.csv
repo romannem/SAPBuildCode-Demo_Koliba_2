@@ -1,0 +1,6 @@
+ID;ecv;tankNumber;date;driver;route;ObjemCelkom;line;createdAt;createdBy;modifiedAt;modifiedBy
+ad9c7d00-33cf-4bcb-b842-e09be02b08a8;ECV1;Tank-01;2021-06-27;John Doe;Route A;500;Line 1;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+d407855c-e109-46ba-8faa-728116ea2511;ECV2;Tank-02;2021-06-27;Jane Smith;Route B;600;Line 2;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+e5892661-ffdd-4319-9e7d-8be55bcb35ef;ECV3;Tank-03;2021-06-27;Mike Johnson;Route C;550;Line 3;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+0228d04b-6ecd-4d38-8c06-f3f3844b6e5f;ECV4;Tank-04;2021-06-27;Emily Davis;Route D;650;Line 4;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin
+0baaa508-bc1c-440e-a8fa-859070abbe29;ECV5;Tank-05;2021-06-27;Chris Lee;Route E;700;Line 5;2021-06-27T14:52:23Z;admin;2021-06-27T14:52:23Z;admin

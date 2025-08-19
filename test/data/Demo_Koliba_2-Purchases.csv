@@ -1,0 +1,6 @@
+ID;customer;name;description;objem;fat;protein;col1;col2;col3;tanker_ID
+ad9c7d00-33cf-4bcb-b842-e09be02b08a8;C001;Whole Milk;Fresh whole milk;150;30;50;1;2;3;ad9c7d00-33cf-4bcb-b842-e09be02b08a8
+d407855c-e109-46ba-8faa-728116ea2511;C002;Low Fat Milk;Reduced fat milk;100;10;40;4;5;6;ad9c7d00-33cf-4bcb-b842-e09be02b08a8
+e5892661-ffdd-4319-9e7d-8be55bcb35ef;C003;Skim Milk;Fat-free milk;75;5;30;7;8;9;d407855c-e109-46ba-8faa-728116ea2511
+0228d04b-6ecd-4d38-8c06-f3f3844b6e5f;C004;Chocolate Milk;Delicious chocolate-flavored;120;25;60;10;11;12;d407855c-e109-46ba-8faa-728116ea2511
+0baaa508-bc1c-440e-a8fa-859070abbe29;C005;Almond Milk;Nut-based milk alternative;80;15;20;13;14;15;ad9c7d00-33cf-4bcb-b842-e09be02b08a8

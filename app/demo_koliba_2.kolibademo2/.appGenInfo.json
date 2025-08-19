@@ -1,0 +1,30 @@
+{
+  "generationParameters": {
+    "generationDate": "Tue Aug 12 2025 12:05:47 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "Local CAP",
+    "metadataFilename": "",
+    "serviceUrl": "http://localhost:4004/service/demo_Koliba_2/",
+    "appName": "demo_koliba_2.kolibademo2",
+    "appTitle": "Koliba demo 2",
+    "appDescription": "Koliba demo 2 ukazka",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.13",
+    "showMockDataInfo": false,
+    "generatorVersion": "1.18.4",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "Tankers"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "None"
+      }
+    ],
+    "launchText": "To launch the generated app, start your CAP project:  and navigate to the following location in your browser:\n\nhttp://localhost:4004/demo_koliba_2.kolibademo2/webapp/index.html"
+  }
+}
